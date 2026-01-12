@@ -1,1 +1,1 @@
-# PORTOFILE_anuradha
+🌟 Modern & responsive personal portfolio website built with HTML5, CSS3, and JavaScript. Features dark mode, smooth animations, form validation, and mobile-first design. Perfect template for developers and designers to showcase their work.
